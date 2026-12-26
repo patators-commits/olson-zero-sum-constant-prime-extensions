@@ -1,0 +1,32 @@
+{
+  "title": "An Upper Bound for the Olson Constant of Prime Cyclic Groups and a Lower Bound via Subgroups and Quotients of Finite Abelian Groups",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4.37.1 formalization of An Upper Bound for the Olson Constant of Prime Cyclic Groups and a Lower Bound via Subgroups and Quotients of Finite Abelian Groups (proved theorems: prime_olson_upper, olson_extension_lower). Both bounds use the standard finite-group Olson constant and require genuine combinatorial arguments involving inverse pairs and lifting zero-sum-free subsets. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.CO",
+    "math.NT"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/olson-zero-sum-constant-prime-extensions",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
